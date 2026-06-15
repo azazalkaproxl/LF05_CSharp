@@ -1,0 +1,14 @@
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\bin\Debug\net10.0\CSVfiltern.exe
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\bin\Debug\net10.0\CSVfiltern.deps.json
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\bin\Debug\net10.0\CSVfiltern.runtimeconfig.json
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\bin\Debug\net10.0\CSVfiltern.dll
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\bin\Debug\net10.0\CSVfiltern.pdb
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.GeneratedMSBuildEditorConfig.editorconfig
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.AssemblyInfoInputs.cache
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.AssemblyInfo.cs
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.csproj.CoreCompileInputs.cache
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.dll
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\refint\CSVfiltern.dll
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.pdb
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\CSVfiltern.genruntimeconfig.cache
+H:\Desktop\LF5\Arrays\LK_Daten\CSVfiltern\CSVfiltern\obj\Debug\net10.0\ref\CSVfiltern.dll
