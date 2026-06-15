@@ -1,0 +1,14 @@
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\bin\Debug\net8.0\ConsolAnwendung.exe
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\bin\Debug\net8.0\ConsolAnwendung.deps.json
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\bin\Debug\net8.0\ConsolAnwendung.runtimeconfig.json
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\bin\Debug\net8.0\ConsolAnwendung.dll
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\bin\Debug\net8.0\ConsolAnwendung.pdb
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.GeneratedMSBuildEditorConfig.editorconfig
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.AssemblyInfoInputs.cache
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.AssemblyInfo.cs
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.csproj.CoreCompileInputs.cache
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.dll
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\refint\ConsolAnwendung.dll
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.pdb
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ConsolAnwendung.genruntimeconfig.cache
+H:\Desktop\LF5\Prog\ConsolAnwendung\ConsolAnwendung\obj\Debug\net8.0\ref\ConsolAnwendung.dll

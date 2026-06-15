@@ -1,0 +1,14 @@
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+H:\Desktop\LF5\Aufgabe2\ConsoleApp1\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll

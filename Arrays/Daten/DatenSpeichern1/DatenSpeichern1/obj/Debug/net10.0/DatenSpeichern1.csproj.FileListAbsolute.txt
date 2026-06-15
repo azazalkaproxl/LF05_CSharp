@@ -1,0 +1,14 @@
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.GeneratedMSBuildEditorConfig.editorconfig
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.AssemblyInfoInputs.cache
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.AssemblyInfo.cs
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.csproj.CoreCompileInputs.cache
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\bin\Debug\net10.0\DatenSpeichern1.exe
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\bin\Debug\net10.0\DatenSpeichern1.deps.json
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\bin\Debug\net10.0\DatenSpeichern1.runtimeconfig.json
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\bin\Debug\net10.0\DatenSpeichern1.dll
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\bin\Debug\net10.0\DatenSpeichern1.pdb
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.dll
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\refint\DatenSpeichern1.dll
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.pdb
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\DatenSpeichern1.genruntimeconfig.cache
+H:\Desktop\LF5\Arrays\Daten\DatenSpeichern1\DatenSpeichern1\obj\Debug\net10.0\ref\DatenSpeichern1.dll
