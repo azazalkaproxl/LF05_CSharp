@@ -1,0 +1,166 @@
+{
+  "name": "ALO-Berlin",
+  "rolle": "",
+  "children": [
+    {
+      "name": "Kollegium",
+      "rolle": "",
+      "children": [
+        {
+          "name": "Schulleitung",
+          "rolle": "",
+          "children": [
+            {
+              "name": "Schofer, Thomas (So)",
+              "rolle": "Schulleitung und Lehrer in den Bereichen Technik und Sonderpädagogik"
+            },
+            {
+              "name": "Schmidt, Janin (Si)",
+              "rolle": "Stellvertretende Schulleitung und Lehrerin im Bereich IT und für Allgemeinbildung"
+            }
+          ]
+        },
+        {
+          "name": "Sekretariate, Verwaltung und Sozialarbeit",
+          "rolle": "",
+          "children": [
+            {
+              "name": "Sekretariate",
+              "rolle": "",
+              "children": [
+                {
+                  "name": "Kahle, F. (Ka)",
+                  "rolle": "Sekretariat (Britz)"
+                },
+                {
+                  "name": "Mosler, M. (Ms)",
+                  "rolle": "Sekretariat (Britz)"
+                },
+                {
+                  "name": "Senogul, R. (Sn)",
+                  "rolle": "Sekretariat (Schöneberg)"
+                }
+              ]
+            },
+            {
+              "name": "Verwaltung",
+              "rolle": "",
+              "children": [
+                {
+                  "name": "Beyer, M. (Be)",
+                  "rolle": "Verwaltung (Britz)"
+                },
+                {
+                  "name": "Fischer, S. (Fi) ",
+                  "rolle": "IT-Administration"
+                }
+              ]
+            },
+            {
+              "name": "Sozialarbeit",
+              "rolle": "",
+              "children": [
+                {
+                  "name": "Pönitz, A. (Poe)",
+                  "rolle": "Schulsozialarbeiterin"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fachbereichs- und Fachleitungen",
+          "rolle": "",
+          "children": [
+            {
+              "name": "Technik",
+              "rolle": "Fachbereich",
+              "children": [
+                {
+                  "name": "Hoffmeier, H. (Hm)",
+                  "rolle": "Fachbereichsleitung Technik"
+                },
+                {
+                  "name": "Pohl, M. (Ph)",
+                  "rolle": "Fachleitung Holz- und Farbtechnik"
+                },
+                {
+                  "name": "Reber, L. (Rr)",
+                  "rolle": "Fachleitung Elektro- und Informationstechnik (kommissarisch)"
+                }
+              ]
+            },
+            {
+              "name": "Wirtschaft und Verwaltung",
+              "rolle": "Fachbereich",
+              "children": [
+                {
+                  "name": "Waize, R. (Wz)",
+                  "rolle": "Fachleitung Kaufleute für Büromanagement & abgeleiteten Berufen"
+                },
+                {
+                  "name": "Friedrich, R. (Fd)",
+                  "rolle": "Fachleitung für neue Berufe im Bereich der Büroberufe"
+                }
+              ]
+            },
+            {
+              "name": "Hauswirtschaft, Gastronomie und Allgemeinbildung",
+              "rolle": "Fachbereich",
+              "children": [
+                {
+                  "name": "Speckmann, K. (Sk)",
+                  "rolle": "Fachbereichsleitung Hauswirtschaft und Gastronomie | Standortleitung Schöneberg"
+                },
+                {
+                  "name": "Scheibe, R. (Sc)",
+                  "rolle": "Fachbereichsleitung Allgemeinbildung und Sport (kommissarisch)"
+                },
+                {
+                  "name": "Heyn, S. (He)",
+                  "rolle": "Fachleitung Hauswirtschaft, Gastronomie und Textiltechnik"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lehrer*innen",
+          "rolle": "Kollegium",
+          "children": [
+            {
+              "name": "Balluneit, U. (Bal)",
+              "rolle": "Lehrer im Bereich Technik"
+            },
+            {
+              "name": "Pommer, D. (Pr)",
+              "rolle": "Lehrer im Bereich Technik"
+            },
+            {
+              "name": "Barnehl, B. (Bl)",
+              "rolle": "Lehrerin in den Bereichen Wirtschaft und Verwaltung und Sonderpädagogik"
+            },
+            {
+              "name": "Rüst, T. (Rü)",
+              "rolle": "Lehrer in den Bereichen Wirtschaft und Verwaltung, Sonderpädagogik und in der Berufsvorbereitung"
+            }
+          ]
+        },
+        {
+          "name": "Lehramtsanwärter*innen",
+          "rolle": "",
+          "children": [
+            {
+              "name": "Gorski, I. (Go)",
+              "rolle": "Lehramtsanwärterin"
+            },
+            {
+              "name": "Sagner, U. (Sg)",
+              "rolle": "Lehramtsanwärterin"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
